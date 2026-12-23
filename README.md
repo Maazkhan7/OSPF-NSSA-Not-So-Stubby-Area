@@ -118,7 +118,7 @@ This lab builds that exact scenario with three Cisco 1941 routers:
         LSA TYPE-7 (inside NSSA)                          LSA TYPE-5 (rest of the network)
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 > 📝 **Naming note:** the Packet Tracer icons are *Router0 / Router1 / Router2*; the CLI prompts in the screenshots show **R1 / R2 / R3**.
 
@@ -501,6 +501,30 @@ Gives `N1`/`E1` routes whose metric grows with the internal path cost.
 | EIGRP | EIGRP Redistribution — external routes in EIGRP (`D EX`) vs OSPF (`E2`/`N2`) |
 
 `OSPF` · `NSSA` · `LSA Type-7` · `LSA Type-5` · `ABR` · `ASBR` · `Redistribution` · `Area Types` · `Default Route`
+
+---
+
+## 📸 Screenshots
+
+**Router0 database type7**
+
+![Router0 database type7](images/01-router0-database-type7.png)
+
+**Router1 database type5 translation**
+
+![Router1 database type5 translation](images/02-router1-database-type5-translation.png)
+
+**Router2 routing table**
+
+![Router2 routing table](images/03-router2-routing-table.png)
+
+**Router1 routing table n2 e2**
+
+![Router1 routing table n2 e2](images/04-router1-routing-table-n2-e2.png)
+
+**Router0 default route**
+
+![Router0 default route](images/05-router0-default-route.png)
 
 ---
 
